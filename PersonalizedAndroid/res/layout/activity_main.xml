@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:weightSum="2">
+
+    <!-- Driver Section -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:background="#F5F5F5"
+	android:layout_marginTop="150dp"
+        android:layout_marginEnd="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Driver Management"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/driver_name_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Driver name"
+            android:inputType="textPersonName"
+            android:layout_marginTop="4dp" />
+
+        <Button
+            android:id="@+id/create_driver_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Driver"
+            android:layout_marginTop="4dp"
+            android:textSize="14sp" />
+
+        <Spinner
+            android:id="@+id/driver_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:prompt="@string/select_driver" />
+
+        <Button
+            android:id="@+id/delete_driver_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Driver"
+            android:layout_marginTop="4dp"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/driver_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Drivers listed here"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <!-- Passenger Section -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="8dp"
+	android:layout_marginTop="150dp"
+        android:background="#E8ECEF"
+        android:layout_marginStart="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Passenger Management"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/driver_select_for_passenger"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:prompt="@string/select_driver_for_passenger" />
+
+        <EditText
+            android:id="@+id/passenger_name_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Passenger name"
+            android:inputType="textPersonName"
+            android:layout_marginTop="4dp" />
+
+        <Button
+            android:id="@+id/create_passenger_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Passenger"
+            android:layout_marginTop="4dp"
+            android:textSize="14sp" />
+
+        <Spinner
+            android:id="@+id/passenger_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:prompt="@string/select_passenger" />
+
+        <Button
+            android:id="@+id/delete_passenger_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Passenger"
+            android:layout_marginTop="4dp"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/passenger_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Passengers listed here"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

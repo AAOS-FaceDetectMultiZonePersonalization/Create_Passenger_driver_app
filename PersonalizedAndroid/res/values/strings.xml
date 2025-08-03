@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Personalized Android</string>
+    <string name="select_driver">Select Driver</string>
+    <string name="select_driver_for_passenger">Select Driver for Passenger</string>
+    <string name="select_passenger">Select Passenger</string>
+</resources>
